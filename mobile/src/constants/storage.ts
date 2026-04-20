@@ -1,0 +1,1 @@
+export const TOKEN_STORAGE_KEY = 'leave_notification_token';
